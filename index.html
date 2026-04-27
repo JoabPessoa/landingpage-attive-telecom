@@ -21,24 +21,20 @@ img { max-width:100%; height:auto; }
 html, body { overflow-x:hidden; max-width:100%; }
 body { font-family:'Montserrat',sans-serif; background:#fff; }
 
-/* TOP BAR — sempre 2 linhas centradas */
+/* TOP BAR — linha única no desktop, quebra suave no mobile */
 .topbar {
   background:#fff;
   padding:8px 24px;
-  display:flex; flex-direction:column; align-items:center;
-  gap:5px;
+  display:flex; flex-direction:row; align-items:center; justify-content:center;
+  gap:20px; flex-wrap:wrap;
   border-bottom:1px solid #eee;
   overflow-x:hidden;
 }
-/* Linha 1: botões + ícones */
 .topbar-actions {
-  display:flex; align-items:center; justify-content:center;
-  gap:10px; flex-wrap:wrap;
+  display:flex; align-items:center; gap:10px; flex-wrap:wrap; justify-content:center;
 }
-/* Linha 2: suporte + e-mail */
 .topbar-suporte-row {
-  display:flex; align-items:center; justify-content:center;
-  gap:20px; flex-wrap:wrap;
+  display:flex; align-items:center; gap:16px; flex-wrap:wrap; justify-content:center;
 }
 .topbar-suporte { font-size:12px; color:#333; font-weight:500; white-space:nowrap; }
 .topbar-suporte strong { font-weight:700; }
@@ -359,8 +355,8 @@ footer { background:var(--blue-dark); padding:60px 60px 0; }
 /* ── MOBILE (≤768px) ────────────────────────────────────────────────────── */
 @media(max-width:768px){
 
-  /* ── TOP BAR mobile: compactar padding e fonte ──────────────────────────── */
-  .topbar { padding:7px 5%; gap:4px; }
+  /* ── TOP BAR mobile: 2 linhas centradas (coluna) ────────────────────────── */
+  .topbar { flex-direction:column; padding:7px 5%; gap:4px; }
   .topbar-actions { gap:8px; }
   .topbar-suporte-row { gap:12px; }
   .topbar-suporte { font-size:10.5px; }
