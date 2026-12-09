@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Área Administrativa | Attive Telecom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginView" class="login-view" hidden>
+  <div class="lg-shell">
+    <section class="lg-hero" aria-hidden="false">
+      <img src="logo-attive.svg" alt="Attive Telecom" class="lg-logo">
+      <div class="lg-hero-body">
+        <span class="lg-badge">Gestão de pessoas</span>
+        <h2>Bem-vindo à sua área</h2>
+        <p>Um espaço feito para os colaboradores da Attive Telecom.</p>
+        <ol class="lg-steps">
+          <li class="on"><b>1</b><span>Entre com seu usuário</span></li>
+          <li><b>2</b><span>Complete seu perfil e foto</span></li>
+          <li><b>3</b><span>Acompanhe seus avisos</span></li>
+        </ol>
+      </div>
+    </section>
+    <section class="lg-form-side">
+      <form id="loginForm" class="lg-form" autocomplete="on" novalidate>
+        <h1>Acesse sua conta</h1>
+        <p class="lg-sub">Exclusivo para colaboradores da Attive Telecom.</p>
+        <label for="loginUser">Usuário</label>
+        <input id="loginUser" name="username" type="text" placeholder="seu.usuario" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+        <label for="loginPass">Senha</label>
+        <div class="pass-wrap">
+          <input id="loginPass" name="password" type="password" placeholder="Sua senha" autocomplete="current-password" required>
+          <button type="button" id="passEye" class="pass-eye" aria-label="Mostrar senha"></button>
+        </div>
+        <div class="lg-row"><button type="button" id="forgotBtn" class="lg-link">Esqueci minha senha</button></div>
+        <div id="loginError" class="form-error" role="alert" hidden></div>
+        <button id="loginBtn" class="lg-btn" type="submit">Entrar</button>
+        <div class="lg-or"><span>ou</span></div>
+        <a class="lg-btn alt" href="../index.html">Voltar ao site da Attive</a>
+        <p class="lg-terms">Acesso restrito a colaboradores autorizados. Mantenha seus dados de acesso em sigilo.</p>
+      </form>
+    </section>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="appView" class="app" hidden>
+  <aside id="sidebar" class="sidebar">
+    <div class="sb-logo"><img src="logo-attive-dark.svg" alt="Attive Telecom"></div>
+    <nav id="menu" aria-label="Menu principal"></nav>
+    <button id="logoutBtn" class="sb-logout" type="button"></button>
+  </aside>
+  <div id="scrim" class="scrim"></div>
+  <div class="main">
+    <header class="topbar">
+      <button id="menuBtn" class="icon-btn only-mobile" type="button" aria-label="Abrir menu"></button>
+      <h1 id="pageTitle"></h1>
+      <div class="top-right">
+        <a class="icon-btn bell" id="bell" href="#/notificacoes" aria-label="Notificações"><span id="bellIcon"></span><span id="bellCount" class="bell-count" hidden>0</span></a>
+        <a class="user-chip" id="userChip" href="#/perfil"></a>
+      </div>
+    </header>
+    <main id="content" class="content" tabindex="-1"></main>
+  </div>
+</div>
+
+<div id="toasts" class="toasts" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.2/dist/jspdf.plugin.autotable.min.js"></script>
+<script src="config.js"></script>
+<script src="core.js"></script>
+<script src="pages-a.js"></script>
+<script src="pages-b.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
