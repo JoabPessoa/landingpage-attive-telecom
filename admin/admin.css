@@ -663,3 +663,20 @@ body { background: var(--bg); }
   .lg-form-side { padding: 26px 22px 32px; }
   .lg-form h1 { font-size: 24px; }
 }
+
+/* --- calendário no celular: mostrar nomes como no computador --- */
+@media (max-width: 760px) {
+  .cal-month { padding: 6px; gap: 3px; }
+  .cal-cell { min-height: 82px; padding: 4px 3px; border-radius: 12px; gap: 2px; }
+  .cal-num { width: 22px; height: 22px; font-size: 11px; }
+  .cal-month .cal-chips { flex-direction: column; flex-wrap: nowrap; gap: 2px; }
+  .cal-month .cal-chip { width: auto; height: auto; min-width: 0; padding: 1px 3px 1px 5px; border-radius: 6px; font-size: 9.5px; line-height: 1.3; gap: 0; box-shadow: inset 2px 0 0 var(--c, #999); background: #fff !important; }
+  .cal-month .cal-chip.k-folga { background: #dff3e4 !important; }
+  .cal-month .cal-chip.k-folga_compensatoria { background: #c9f1e6 !important; }
+  .cal-month .cal-chip span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cal-month .cal-chip .sw { display: none; }
+  .cal-month .cal-hol { font-size: 8.5px; width: auto; height: auto; padding: 1px 4px; border-radius: 6px; background: #fff1e6; line-height: 1.3; }
+  .cal-more, .cal-rest { font-size: 9px; padding: 1px 2px; }
+  .cal-more .lbl { display: none; }
+  .cal-more::after { content: " trab."; }
+}
