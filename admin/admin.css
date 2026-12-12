@@ -687,3 +687,13 @@ body { background: var(--bg); }
   table.tbl td[data-l="Quem trabalha"]::before { flex-basis: 100%; }
   table.tbl td[data-l="Quem trabalha"] .chip { margin: 0 !important; max-width: 100%; }
 }
+
+/* --- início no celular: "Acesso rápido" aparece primeiro --- */
+@media (max-width: 760px) {
+  .home-main { display: flex; flex-direction: column; min-width: 0; }
+  .home-main > .sec-head { order: -2; margin-top: 0 !important; }
+  .home-main > .tiles { order: -1; margin-bottom: 24px; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .home-main > .tiles .tile { flex-direction: column; align-items: flex-start; gap: 8px; padding: 14px; }
+  .home-main > .tiles .tile-tx b { font-size: 13.5px; }
+  .home-main > .tiles .tile-tx span { font-size: 11.5px; }
+}
