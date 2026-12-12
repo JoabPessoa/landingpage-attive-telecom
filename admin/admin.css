@@ -680,3 +680,10 @@ body { background: var(--bg); }
   .cal-more .lbl { display: none; }
   .cal-more::after { content: " trab."; }
 }
+
+/* --- feriados no celular: "Quem trabalha" quebra em linhas em vez de cortar na lateral --- */
+@media (max-width: 760px) {
+  table.tbl td[data-l="Quem trabalha"] { flex-wrap: wrap; justify-content: flex-start; text-align: left; gap: 6px; }
+  table.tbl td[data-l="Quem trabalha"]::before { flex-basis: 100%; }
+  table.tbl td[data-l="Quem trabalha"] .chip { margin: 0 !important; max-width: 100%; }
+}
